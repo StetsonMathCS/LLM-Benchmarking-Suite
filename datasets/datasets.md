@@ -132,9 +132,11 @@ pipes (e.g., `SECURITY|BUGS|PERFORMANCE`). The evaluated version of the framewor
 does not use this field: the score is the embedding similarity between the
 generated review and the `review` text.
 
-<!-- AUTHOR TODO before hosting: state how these records and their reference reviews were
-written and checked (the same statement as in Section 3.3 of the paper). An earlier version
-of this file attributed them to the CodeReviewer dataset; the paper does not. -->
+### Provenance
+
+The 20 Python records used in the study are synthetic examples written from scratch
+with AI assistance (Claude Code) in March 2026. No independent second-person review
+of these records was recorded.
 
 ---
 
