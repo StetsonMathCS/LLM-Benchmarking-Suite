@@ -1,0 +1,19 @@
+run,task,dimension,scored_outputs,no_original_supplied_score_fixed_at_1,outputs_with_reported_findings,score_below_1,outputs_passing_main_dimension,of_those_score_below_1
+run 1,bug_fixing,linting,277,277,22,0,197,0
+run 1,bug_fixing,vulnerabilities,277,277,1,0,197,0
+run 1,refactoring,linting,180,0,32,22,120,3
+run 1,refactoring,vulnerabilities,180,0,0,0,120,0
+run 1,translation,linting,270,0,0,0,156,0
+run 1,translation,vulnerabilities,270,0,0,0,156,0
+run 2,bug_fixing,linting,278,278,21,0,194,0
+run 2,bug_fixing,vulnerabilities,278,278,1,0,194,0
+run 2,refactoring,linting,179,0,35,23,117,4
+run 2,refactoring,vulnerabilities,179,0,0,0,117,0
+run 2,translation,linting,270,0,0,0,159,0
+run 2,translation,vulnerabilities,270,0,0,0,159,0
+run 3,bug_fixing,linting,275,275,22,0,195,0
+run 3,bug_fixing,vulnerabilities,275,275,2,0,195,0
+run 3,refactoring,linting,180,0,40,30,116,6
+run 3,refactoring,vulnerabilities,180,0,0,0,116,0
+run 3,translation,linting,270,0,0,0,159,0
+run 3,translation,vulnerabilities,270,0,0,0,159,0

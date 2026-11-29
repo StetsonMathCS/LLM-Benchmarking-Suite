@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Final composite score (\%) per model under the two run conditions. Hit limit: responses stopped by the token limit. Empty: responses with no answer text.}
+\label{tab:beforeafter}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{4,096-token limit} & \multicolumn{3}{c}{16,384-token limit} & \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & Final & Hit limit & Empty & Final & Hit limit & Empty & Change \\
+\midrule
+gemma4 & 85.78 & 3 & 3 & 87.77 & 0 & 0 & $+$1.99 \\
+nemotron-3.5-lightning & 66.38 & 84 & 68 & 87.08 & 2 & 2 & $+$20.70 \\
+qwen3.8 & 83.95 & 5 & 3 & 85.42 & 0 & 0 & $+$1.48 \\
+gpt-oss & 83.84 & 3 & 1 & 84.84 & 0 & 0 & $+$1.00 \\
+qwen3.6 & 53.83 & 166 & 149 & 84.23--85.16 & 0 & 0 & $+$30.40 \\
+llama3 & 76.34 & 0 & 0 & 77.05 & 0 & 0 & $+$0.71 \\
+ministral-3 & 72.81 & 0 & 0 & 73.65--73.78 & 0 & 0 & $+$0.85 \\
+phi4-mini & 66.74--66.86 & 2 & 0 & 68.31 & 5 & 0 & $+$1.57 \\
+mistral & 56.75 & 0 & 0 & 57.40 & 0 & 0 & $+$0.65 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize A range is given where records could not be scored; its ends count those records as zero and as full marks. qwen3.6: 4 record(s) not scored. ministral-3: 1 record(s) not scored.}
+\end{table*}

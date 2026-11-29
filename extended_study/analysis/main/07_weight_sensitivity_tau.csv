@@ -1,0 +1,4 @@
+scenario,mean_kendall_tau,p5_kendall_tau,share_of_draws_with_identical_ranking,share_of_draws_with_same_top_model
+task_weights_perturbed,0.982,0.944,0.701,0.968
+task_and_dimension_weights_perturbed,0.979,0.944,0.662,0.939
+uniform_random_weights,0.817,0.500,0.082,0.507

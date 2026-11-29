@@ -1,0 +1,7 @@
+task,mean_over_models_pct,sample_sd_points,population_sd_points,lowest_model_pct,highest_model_pct
+code_generation,84.75,12.67,11.94,58.8,95.8
+bug_fixing,78.77,17.72,16.71,49.0,93.0
+refactoring,72.79,14.24,13.42,39.7,86.5
+translation,75.22,5.05,4.76,63.1,78.7
+test_generation,73.24,13.11,12.36,52.5,88.3
+code_review,79.85,3.42,3.23,74.4,84.9

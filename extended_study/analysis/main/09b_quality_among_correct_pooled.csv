@@ -1,0 +1,13 @@
+task,dimension,correct_outputs_all_models,with_score_below_1,share
+code_generation,code_consistency,1175,252,0.2145
+bug_fixing,code_consistency,197,3,0.0152
+bug_fixing,linting,197,0,0.0000
+bug_fixing,vulnerabilities,197,0,0.0000
+bug_fixing,structural_similarity,197,184,0.9340
+refactoring,code_consistency,120,13,0.1083
+refactoring,linting,120,3,0.0250
+refactoring,vulnerabilities,120,0,0.0000
+refactoring,runtime_analysis,120,75,0.6250
+translation,code_consistency,156,87,0.5577
+translation,linting,156,0,0.0000
+translation,vulnerabilities,156,0,0.0000

@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Final score under the original scoring profile and under strict scoring: correctness gate, no security dimension, value-based translation check, and zero for an unchanged input. The last three columns also rescale code-review similarity to the no-effort floor. Kendall $\tau$ against the original ranking: 1.00 and 0.94.}
+\label{tab:strict}
+\begin{tabular}{lrrrcrrcr}
+\toprule
+Model & Original & Rank & Strict & 95\% interval & Rank & Strict + review floor & 95\% interval & Rank \\
+\midrule
+gemma4 & 87.8 & 1 & 89.5 & [86.5, 92.2] & 1 & 83.0 & [79.7, 86.0] & 1 \\
+nemotron-3.5-lightning & 87.1 & 2 & 87.9 & [84.3, 91.1] & 2 & 79.6 & [75.8, 83.2] & 2 \\
+qwen3.8 & 85.4 & 3 & 86.2 & [82.6, 89.5] & 3 & 79.0 & [75.3, 82.5] & 3 \\
+gpt-oss & 84.8 & 4 & 85.5 & [82.1, 88.7] & 4 & 76.7 & [73.1, 79.9] & 5 \\
+qwen3.6 & 84.2--85.2 & 5 & 84.2--85.1 & [80.3, 88.9] & 5 & 77.1--78.0 & [73.0, 82.0] & 4 \\
+llama3 & 77.0 & 6 & 72.2 & [67.2, 76.9] & 6 & 62.9 & [57.8, 67.7] & 6 \\
+ministral-3 & 73.7--73.8 & 7 & 68.9--69.0 & [64.1, 73.7] & 7 & 59.1--59.2 & [54.3, 63.9] & 7 \\
+phi4-mini & 68.3 & 8 & 59.1 & [54.1, 64.1] & 8 & 50.8 & [45.7, 55.9] & 8 \\
+mistral & 57.4 & 9 & 43.4 & [38.5, 48.6] & 9 & 34.7 & [29.6, 40.0] & 9 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize A range is given where records could not be scored; its ends count those records as zero and as full marks. Intervals: paired bootstrap, 10000 resamples.}
+\end{table*}

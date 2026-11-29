@@ -1,0 +1,41 @@
+model,task,nonempty_outputs_failing_core_dimension,mean_composite_awarded,max_composite_awarded
+gemma4,code_generation,1,0.2667,0.2667
+nemotron-3.5-lightning,code_generation,4,0.4000,0.4000
+qwen3.8,code_generation,4,0.4000,0.4000
+gpt-oss,code_generation,12,0.3333,0.4000
+qwen3.6,code_generation,7,0.3810,0.4000
+llama3,code_generation,46,0.3884,0.4000
+ministral-3,code_generation,53,0.3874,0.4000
+phi4-mini,code_generation,70,0.3695,0.4000
+mistral,code_generation,103,0.3676,0.4000
+ALL MODELS,code_generation,300,0.3742,0.4000
+gemma4,bug_fixing,3,0.2911,0.2983
+nemotron-3.5-lightning,bug_fixing,2,0.2905,0.2983
+qwen3.8,bug_fixing,4,0.2955,0.3000
+gpt-oss,bug_fixing,3,0.2919,0.3000
+qwen3.6,bug_fixing,4,0.2209,0.2996
+llama3,bug_fixing,9,0.2956,0.2997
+ministral-3,bug_fixing,13,0.2927,0.3000
+phi4-mini,bug_fixing,21,0.2977,0.3000
+mistral,bug_fixing,22,0.2824,0.3000
+ALL MODELS,bug_fixing,81,0.2880,0.3000
+gemma4,refactoring,3,0.2389,0.2500
+nemotron-3.5-lightning,refactoring,4,0.2438,0.2500
+qwen3.8,refactoring,5,0.2433,0.2500
+gpt-oss,refactoring,4,0.2250,0.2500
+qwen3.6,refactoring,7,0.2214,0.2500
+llama3,refactoring,6,0.2222,0.2500
+ministral-3,refactoring,8,0.2125,0.2500
+phi4-mini,refactoring,8,0.2083,0.2500
+mistral,refactoring,15,0.1967,0.2500
+ALL MODELS,refactoring,60,0.2168,0.2500
+gemma4,translation,11,0.4795,0.5000
+nemotron-3.5-lightning,translation,12,0.4688,0.5000
+qwen3.8,translation,11,0.4795,0.5000
+gpt-oss,translation,11,0.4795,0.5000
+qwen3.6,translation,12,0.4625,0.5000
+llama3,translation,15,0.4750,0.5000
+ministral-3,translation,11,0.4864,0.5000
+phi4-mini,translation,12,0.4750,0.5000
+mistral,translation,19,0.4487,0.5000
+ALL MODELS,translation,114,0.4711,0.5000

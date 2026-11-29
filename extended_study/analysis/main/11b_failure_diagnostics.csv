@@ -1,0 +1,166 @@
+model,task,category,diagnostic,exception,count
+gemma4,bug_fixing,wrong_output,,,3
+gemma4,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,1
+gemma4,refactoring,runtime_error,candidate execution failed,AttributeError,1
+gemma4,refactoring,runtime_error,candidate execution failed,TypeError,1
+gemma4,refactoring,wrong_output,,,1
+gemma4,test_generation,invalid_tests,generated test syntax error,,1
+gemma4,translation,wrong_output,,,11
+gpt-oss,bug_fixing,wrong_output,,,2
+gpt-oss,bug_fixing,timeout,wall-time limit exceeded,,1
+gpt-oss,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,4
+gpt-oss,code_generation,crashed_before_checks,candidate syntax error at line 23: invalid syntax,,2
+gpt-oss,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,ModuleNotFoundError,1
+gpt-oss,code_generation,crashed_before_checks,candidate syntax error at line 38: invalid syntax,,1
+gpt-oss,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ValueError,1
+gpt-oss,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,1
+gpt-oss,code_generation,crashed_before_checks,candidate syntax error at line 18: invalid syntax,,1
+gpt-oss,code_generation,crashed_before_checks,candidate syntax error at line 44: invalid syntax,,1
+gpt-oss,refactoring,runtime_error,candidate execution failed,AttributeError,3
+gpt-oss,refactoring,runtime_error,candidate execution failed,TypeError,1
+gpt-oss,test_generation,invalid_tests,generated test syntax error,,5
+gpt-oss,test_generation,invalid_tests,generated suite timed out,,2
+gpt-oss,translation,wrong_output,,,11
+llama3,bug_fixing,wrong_output,,,8
+llama3,bug_fixing,runtime_error,candidate execution failed,IndexError,1
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,31
+llama3,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,NameError,7
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,NameError,2
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ImportError,2
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,IndexError,1
+llama3,code_generation,timeout,candidate timed out during trusted reference check,,1
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AttributeError,1
+llama3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,1
+llama3,refactoring,runtime_error,candidate execution failed,AttributeError,3
+llama3,refactoring,runtime_error,candidate execution failed,TypeError,1
+llama3,refactoring,wrong_output,,,1
+llama3,refactoring,runtime_error,candidate execution failed,NameError,1
+llama3,test_generation,invalid_tests,generated suite timed out,,2
+llama3,translation,wrong_output,,,12
+llama3,translation,runtime_error,candidate execution failed,ReferenceError,3
+ministral-3,bug_fixing,wrong_output,,,7
+ministral-3,bug_fixing,timeout,wall-time limit exceeded,,2
+ministral-3,bug_fixing,runtime_error,candidate execution failed,RecursionError,1
+ministral-3,bug_fixing,runtime_error,candidate execution failed,IndexError,1
+ministral-3,bug_fixing,runtime_error,candidate execution failed,TypeError,1
+ministral-3,bug_fixing,runtime_error,candidate execution failed,,1
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,43
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,NameError,2
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ImportError,2
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,2
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ValueError,1
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AttributeError,1
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,,1
+ministral-3,code_generation,failed_reference_checks,trusted reference checker rejected candidate,IndexError,1
+ministral-3,refactoring,runtime_error,candidate execution failed,AttributeError,3
+ministral-3,refactoring,runtime_error,candidate execution failed,TypeError,3
+ministral-3,refactoring,runtime_error,candidate execution failed,ValueError,1
+ministral-3,refactoring,runtime_error,candidate execution failed,SyntaxError,1
+ministral-3,test_generation,invalid_tests,generated suite timed out,,5
+ministral-3,test_generation,invalid_tests,generated test syntax error,,1
+ministral-3,test_generation,invalid_tests,structured pytest reporting unavailable,,1
+ministral-3,translation,wrong_output,,,11
+mistral,bug_fixing,wrong_output,,,11
+mistral,bug_fixing,runtime_error,candidate execution failed,SyntaxError,7
+mistral,bug_fixing,runtime_error,candidate execution failed,RecursionError,2
+mistral,bug_fixing,timeout,wall-time limit exceeded,,1
+mistral,bug_fixing,runtime_error,candidate execution failed,ValueError,1
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,69
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,10
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ValueError,5
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,IndexError,3
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,UnboundLocalError,2
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AttributeError,2
+mistral,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,ModuleNotFoundError,2
+mistral,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,TypeError,2
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,,2
+mistral,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,NameError,1
+mistral,code_generation,timeout,candidate timed out during trusted reference check,,1
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,OverflowError,1
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,RecursionError,1
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,NameError,1
+mistral,code_generation,failed_reference_checks,trusted reference checker rejected candidate,KeyError,1
+mistral,refactoring,runtime_error,candidate execution failed,TypeError,5
+mistral,refactoring,runtime_error,candidate execution failed,NameError,3
+mistral,refactoring,wrong_output,,,3
+mistral,refactoring,runtime_error,candidate execution failed,AttributeError,2
+mistral,refactoring,runtime_error,candidate execution failed,SyntaxError,2
+mistral,test_generation,invalid_tests,generated suite timed out,,4
+mistral,test_generation,tests_detect_nothing,,,2
+mistral,test_generation,invalid_tests,generated test syntax error,,2
+mistral,test_generation,invalid_tests,generated suite failed collection,,2
+mistral,translation,runtime_error,candidate execution failed,SyntaxError,11
+mistral,translation,wrong_output,,,8
+nemotron-3.5-lightning,bug_fixing,wrong_output,,,2
+nemotron-3.5-lightning,bug_fixing,empty_at_token_limit,model returned empty output,,1
+nemotron-3.5-lightning,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,3
+nemotron-3.5-lightning,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,1
+nemotron-3.5-lightning,code_generation,empty_at_token_limit,model returned empty output,,1
+nemotron-3.5-lightning,refactoring,runtime_error,candidate execution failed,AttributeError,2
+nemotron-3.5-lightning,refactoring,runtime_error,candidate execution failed,TypeError,1
+nemotron-3.5-lightning,refactoring,runtime_error,candidate execution failed,SyntaxError,1
+nemotron-3.5-lightning,translation,wrong_output,,,12
+phi4-mini,bug_fixing,wrong_output,,,15
+phi4-mini,bug_fixing,timeout,wall-time limit exceeded,,2
+phi4-mini,bug_fixing,runtime_error,candidate execution failed,RecursionError,2
+phi4-mini,bug_fixing,runtime_error,candidate execution failed,TypeError,1
+phi4-mini,bug_fixing,runtime_error,candidate execution failed,ValueError,1
+phi4-mini,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,46
+phi4-mini,code_generation,failed_reference_checks,trusted reference checker rejected candidate,TypeError,4
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 2: '(' was never closed,,3
+phi4-mini,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,NameError,2
+phi4-mini,code_generation,failed_reference_checks,trusted reference checker rejected candidate,IndexError,2
+phi4-mini,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ValueError,2
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 9: '(' was never closed,,1
+phi4-mini,code_generation,failed_reference_checks,trusted reference checker rejected candidate,KeyError,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 7: invalid syntax,,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 17: '(' was never closed,,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 10: invalid syntax,,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 3: closing parenthesis ']' does not match opening parenthesis '(',,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 4: '(' was never closed,,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 18: invalid syntax,,1
+phi4-mini,code_generation,crashed_before_checks,"candidate syntax error at line 2: f-string: expecting '=', or '!', or ':', or '}'",,1
+phi4-mini,code_generation,crashed_before_checks,candidate syntax error at line 7: '(' was never closed,,1
+phi4-mini,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,TypeError,1
+phi4-mini,refactoring,runtime_error,candidate execution failed,AttributeError,5
+phi4-mini,refactoring,runtime_error,candidate execution failed,KeyError,1
+phi4-mini,refactoring,runtime_error,candidate execution failed,NameError,1
+phi4-mini,refactoring,runtime_error,candidate execution failed,TypeError,1
+phi4-mini,test_generation,invalid_tests,generated test syntax error,,11
+phi4-mini,test_generation,invalid_tests,generated suite failed collection,,5
+phi4-mini,test_generation,invalid_tests,generated suite timed out,,2
+phi4-mini,test_generation,truncated_nonempty,generated test syntax error at line 1: invalid syntax,,1
+phi4-mini,test_generation,truncated_nonempty,generated test syntax error at line 861: '[' was never closed,,1
+phi4-mini,test_generation,truncated_nonempty,generated test syntax error at line 257: closing parenthesis ']' does not match opening parenthesis '(',,1
+phi4-mini,test_generation,truncated_nonempty,generated test syntax error at line 642: expected '(',,1
+phi4-mini,test_generation,truncated_nonempty,generated test syntax error at line 1384: '(' was never closed,,1
+phi4-mini,translation,wrong_output,,,8
+phi4-mini,translation,runtime_error,candidate execution failed,,2
+phi4-mini,translation,runtime_error,candidate execution failed,TypeError,1
+phi4-mini,translation,runtime_error,candidate execution failed,SyntaxError,1
+qwen3.6,bug_fixing,wrong_output,,,3
+qwen3.6,bug_fixing,not_scored,no stored result for this record,,1
+qwen3.6,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ImportError,3
+qwen3.6,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,3
+qwen3.6,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,NameError,1
+qwen3.6,refactoring,runtime_error,candidate execution failed,NameError,2
+qwen3.6,refactoring,runtime_error,candidate execution failed,AttributeError,2
+qwen3.6,refactoring,runtime_error,candidate execution failed,TypeError,2
+qwen3.6,refactoring,wrong_output,,,1
+qwen3.6,test_generation,not_scored,no stored result for this record,,3
+qwen3.6,test_generation,invalid_tests,generated test syntax error,,1
+qwen3.6,translation,wrong_output,,,12
+qwen3.8,bug_fixing,wrong_output,,,3
+qwen3.8,bug_fixing,runtime_error,candidate execution failed,IndexError,1
+qwen3.8,code_generation,failed_reference_checks,trusted reference checker rejected candidate,ImportError,2
+qwen3.8,code_generation,crashed_before_checks,candidate failed before trusted checks could be invoked,ModuleNotFoundError,1
+qwen3.8,code_generation,failed_reference_checks,trusted reference checker rejected candidate,AssertionError,1
+qwen3.8,refactoring,runtime_error,candidate execution failed,AttributeError,2
+qwen3.8,refactoring,runtime_error,candidate execution failed,NameError,1
+qwen3.8,refactoring,runtime_error,candidate execution failed,TypeError,1
+qwen3.8,refactoring,wrong_output,,,1
+qwen3.8,test_generation,invalid_tests,generated suite failed collection,,5
+qwen3.8,test_generation,tests_detect_nothing,,,3
+qwen3.8,test_generation,invalid_tests,generated test syntax error,,1
+qwen3.8,test_generation,invalid_tests,generated suite timed out,,1
+qwen3.8,translation,wrong_output,,,11

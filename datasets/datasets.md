@@ -1,7 +1,7 @@
 # Datasets
 
 This document describes the source, structure, and record counts for each
-benchmark dataset used in the LLM Testing Suite.
+benchmark dataset used in FACETS.
 
 ## Summary
 
@@ -10,7 +10,7 @@ benchmark dataset used in the LLM Testing Suite.
 | Bug Fixing | 31 | 50 | 50 | QuixBugs, Defects4C, FixJS |
 | Code Completion | 164 | 34 | 32 | OpenAI HumanEval |
 | Code Generation | 164 | 24 | 36 | OpenAI HumanEval |
-| Code Review | 20 | 20 | 20 | Microsoft CodeReviewer |
+| Code Review | 20 | 20 | 20 | Seeded-defect functions with reference reviews |
 | Partial Transform | 30 | -- | -- | JetBrains LCA |
 | Refactoring | 20 | 20 | 19 | Synthetically generated |
 | Test Generation | 80 | -- | -- | Derived from HumanEval |
@@ -119,22 +119,24 @@ issues, design problems, and other quality concerns.
 
 | Language | Records | Source |
 |----------|---------|--------|
-| Python | 20 | **Microsoft CodeReviewer** |
-| C++ | 20 | **Microsoft CodeReviewer** |
-| JavaScript | 20 | **Microsoft CodeReviewer** |
+| Python | 20 | Seeded-defect functions with reference reviews |
+| C++ | 20 | Seeded-defect functions with reference reviews |
+| JavaScript | 20 | Seeded-defect functions with reference reviews |
 
-### All Languages — Microsoft CodeReviewer
+### All Languages
 
-Adapted from the
-[CodeReviewer](https://github.com/microsoft/CodeBERT/tree/master/CodeReviewer)
-dataset released as part of Microsoft's CodeBERT project. The `expected_reviews`
-field contains pipe-separated issue categories (e.g.,
-`SECURITY|BUGS|PERFORMANCE`) used for scoring review completeness.
+Each record is a short function that contains seeded defects, paired with one
+reference review whose findings are tagged by category (for example `[SECURITY]`
+or `[BUGS]`). The `expected_reviews` field lists those categories separated by
+pipes (e.g., `SECURITY|BUGS|PERFORMANCE`). The evaluated version of the framework
+does not use this field: the score is the embedding similarity between the
+generated review and the `review` text.
 
-**Citation:**
-> S. Lu et al., "CodeXGLUE: A Machine Learning Benchmark Dataset for Code
-> Understanding and Generation," in Proceedings of NeurIPS Datasets and
-> Benchmarks Track, 2021.
+### Provenance
+
+The 20 Python records used in the study are synthetic examples written from scratch
+with AI assistance (Claude Code) in March 2026. No independent second-person review
+of these records was recorded.
 
 ---
 

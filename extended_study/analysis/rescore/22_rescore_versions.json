@@ -1,0 +1,7 @@
+{
+ "eslint": "9.39.5",
+ "@eslint/js": "9.39.5",
+ "eslint-plugin-security": "4.2.1",
+ "globals": "14.0.0",
+ "node": "v22.23.4"
+}

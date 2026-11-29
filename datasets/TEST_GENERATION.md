@@ -44,7 +44,7 @@ The test pass rate dimension now uses **mutation testing** to measure test quali
 ### Quick Test (10 records)
 
 ```bash
-cd "d:/STETSON CLASSES/SENIOR RESEARCH/codebase"
+cd <repo>
 .venv/Scripts/python.exe scripts/test_mutation_standalone.py --limit 10
 ```
 

@@ -1,0 +1,10 @@
+model,published_pct,published_rank,excluding_own_empty_outputs_pct,rank_excluding_own_empty,records_where_no_model_was_empty_pct,rank_on_common_records
+gemma4,87.77,1,87.77,1,87.85,1
+nemotron-3.5-lightning,87.08,2,87.70,2,87.70,2
+qwen3.8,85.42,3,85.42,3,85.47,3
+gpt-oss,84.84,4,84.84,4,84.91,4
+qwen3.6,84.23,5,84.23,5,84.29,5
+llama3,77.05,6,77.05,6,77.02,6
+ministral-3,73.65,7,73.65,7,73.57,7
+phi4-mini,68.31,8,68.31,8,68.48,8
+mistral,57.40,9,57.40,9,57.18,9

@@ -1,0 +1,11 @@
+model,scored_suites,unittest_style,other_style,naming_check_fails,percent_fails,fails_unittest_style,fails_other_style
+gemma4,80,80,0,78,97.5,78,0
+nemotron-3.5-lightning,80,80,0,78,97.5,78,0
+qwen3.8,80,48,32,53,66.2,48,5
+gpt-oss,80,60,20,60,75.0,59,1
+qwen3.6,77,61,16,61,79.2,60,1
+llama3,80,80,0,78,97.5,78,0
+ministral-3,80,80,0,79,98.8,79,0
+phi4-mini,80,27,53,31,38.8,27,4
+mistral,80,79,1,79,98.8,79,0
+ALL,717,595,122,597,83.3,586,11

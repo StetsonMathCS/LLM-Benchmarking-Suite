@@ -1,0 +1,5 @@
+run,code_generation_outputs,outputs_containing_a_process_exit_call,of_those_accepted_by_the_reference_tests,outputs_referring_to_the_test_module_the_module_table_or_process_control
+results/tok16384,1476,0,0,0
+results/tok16384_run2,1476,0,0,0
+results/tok16384_run3,1476,0,0,0
+results/tok4096,1476,0,0,0

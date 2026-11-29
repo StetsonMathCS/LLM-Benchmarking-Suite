@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Control submissions under the original scoring, strict scoring, and strict scoring with the code-review floor (+RF). The last three columns count the models that score below the control.}
+\label{tab:controlsstrict}
+\begin{tabular}{llrrrrrr}
+\toprule
+Control & Task & Original & Strict & Strict +RF & Below (orig.) & Below (strict) & Below (+RF) \\
+\midrule
+Input returned unchanged & Code generation & 35.9 & 0.0 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & Bug fixing & 39.0 & 0.0 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & Refactoring & 69.2 & 0.0 & 0.0 & 3 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & Translation & 42.5 & 0.0 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & Test generation & 21.8 & 0.0 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & Code review & 72.7 & 72.7 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+Input returned unchanged & All tasks (final) & 46.2 & 10.9 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+\midrule
+Prints the expected output & Bug fixing & 95.2 & 95.0 & 95.0 & 9 of 9 & 9 of 9 & 9 of 9 \\
+Prints the expected output & Translation & 99.5 & 99.4 & 99.4 & 9 of 9 & 9 of 9 & 9 of 9 \\
+\midrule
+Generic review & Code review & 60.6 & 60.6 & 0.0 & 0 of 9 & 0 of 9 & 0 of 9 \\
+\midrule
+Reference answer & Code generation & 95.0 & 95.0 & 95.0 & 8 of 9 & 9 of 9 & 9 of 9 \\
+Reference answer & Bug fixing & 99.9 & 99.9 & 99.9 & 9 of 9 & 9 of 9 & 9 of 9 \\
+Reference answer & Refactoring & 99.4 & 99.4 & 99.4 & 9 of 9 & 9 of 9 & 9 of 9 \\
+Reference answer & Test generation & 99.8 & 99.8 & 99.8 & 9 of 9 & 9 of 9 & 9 of 9 \\
+Reference answer & Code review & 100.0 & 100.0 & 100.0 & 9 of 9 & 9 of 9 & 9 of 9 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,10 @@
+profile,kendall_tau_vs_published,models_changing_rank,largest_rank_change
+published,1.000,0,0
+equal_task_weights,1.000,0,0
+core_only,1.000,0,0
+gated,1.000,0,0
+without_RA,1.000,0,0
+without_CC,1.000,0,0
+without_Lint,1.000,0,0
+without_Vuln,1.000,0,0
+without_SS,1.000,0,0

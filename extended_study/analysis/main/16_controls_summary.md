@@ -1,0 +1,21 @@
+# Control submissions against the 9 models
+
+- Code generation  Unchanged input 35.9; Reference answer 95.0 | models 58.8 to 95.8 (mean 84.7) | models below unchanged input: 0 of 9
+- Bug fixing       Unchanged input 39.0; Prints expected output 95.2; Reference answer 99.9 | models 49.0 to 93.0 (mean 79.1) | models below unchanged input: 0 of 9
+- Refactoring      Unchanged input 69.2; Reference answer 99.4 | models 39.7 to 86.5 (mean 72.8) | models below unchanged input: 3 of 9
+- Translation      Unchanged input 42.5; Prints expected output 99.5 | models 63.1 to 78.7 (mean 75.2) | models below unchanged input: 0 of 9
+- Test generation  Unchanged input 21.8; Reference answer 99.8 | models 52.5 to 88.3 (mean 73.7) | models below unchanged input: 0 of 9
+- Code review      Unchanged input 72.7; Generic review 60.6; Reference answer 100.0 | models 74.4 to 84.9 (mean 79.9) | models below unchanged input: 0 of 9
+- Final score      Unchanged input 46.2 | models 57.4 to 87.8 (mean 78.5) | models below unchanged input: 0 of 9
+- Unchanged input, Code generation: task-completion dimension mean 0.000
+- Unchanged input, Bug fixing: task-completion dimension mean 0.129
+- Unchanged input, Refactoring: task-completion dimension mean 0.600
+- Unchanged input, Translation: task-completion dimension mean 0.000
+- Unchanged input, Test generation: task-completion dimension mean 0.000
+- Prints expected output, Bug fixing: task-completion dimension mean 1.000
+- Prints expected output, Translation: task-completion dimension mean 1.000
+- Reference answer, Code generation: task-completion dimension mean 1.000
+- Reference answer, Bug fixing: task-completion dimension mean 1.000
+- Reference answer, Refactoring: task-completion dimension mean 1.000
+- Reference answer, Test generation: task-completion dimension mean 1.000
+- Note: Reference answer, Code review: 2 of 20 records ended in an evaluator error and are left out of the mean

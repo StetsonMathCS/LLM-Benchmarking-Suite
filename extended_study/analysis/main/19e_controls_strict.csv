@@ -1,0 +1,16 @@
+control,task,records,original,strict,strict_review_unscaled,models_below_original,models_below_strict,note,models_below_strict_review_unscaled
+echo,code_generation,164,35.85,0.00,0.00,0,0,,0
+echo,bug_fixing,31,39.03,0.00,0.00,0,0,,0
+echo,refactoring,20,69.23,0.00,0.00,3,0,,0
+echo,translation,30,42.50,0.00,0.00,0,0,,0
+echo,test_generation,80,21.77,0.00,0.00,0,0,,0
+echo,code_review,20,72.74,0.00,72.74,0,0,,0
+echo,FINAL,,46.24,0.00,10.91,0,0,,0
+fixed_output,bug_fixing,31,95.21,94.95,94.95,9,9,,9
+fixed_output,translation,30,99.50,99.44,99.44,9,9,,9
+generic_review,code_review,20,60.64,0.00,60.64,0,0,,0
+reference,code_generation,164,94.96,94.96,94.96,8,9,,9
+reference,bug_fixing,31,99.93,99.93,99.93,9,9,,9
+reference,refactoring,20,99.39,99.36,99.36,9,9,,9
+reference,test_generation,80,99.79,99.79,99.79,9,9,,9
+reference,code_review,20,100.00,100.00,100.00,9,9,,9
