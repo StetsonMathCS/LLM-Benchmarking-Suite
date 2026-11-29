@@ -1,0 +1,10 @@
+model,records_not_scored,final_pct_counting_them_as_scored_here,final_pct_if_they_had_full_marks
+gemma4,0,87.77,87.77
+nemotron-3.5-lightning,0,87.08,87.08
+qwen3.8,0,85.42,85.42
+gpt-oss,0,84.84,84.84
+qwen3.6,4,84.23,85.16
+llama3,0,77.05,77.05
+ministral-3,1,73.65,73.78
+phi4-mini,0,68.31,68.31
+mistral,0,57.40,57.40

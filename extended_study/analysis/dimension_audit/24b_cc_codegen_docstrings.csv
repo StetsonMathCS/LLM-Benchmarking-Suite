@@ -1,0 +1,11 @@
+model,scored_outputs,with_triple_quoted_docstring,percent_with_docstring,quotes_check_fails,percent_fails,fails_with_docstring,fails_without_docstring,failures_whose_literals_outside_docstrings_mix_both_styles,docstrings_repeating_the_prompt_docstring,docstrings_where_the_prompt_docstring_is_too_short_to_tell
+gemma4,164,164,100.0,59,36.0,59,0,4,157,5
+nemotron-3.5-lightning,163,75,46.0,19,11.7,19,0,0,59,5
+qwen3.8,164,114,69.5,41,25.0,41,0,3,107,5
+gpt-oss,164,161,98.2,43,26.2,42,1,8,75,5
+qwen3.6,164,115,70.1,39,23.8,38,1,3,108,5
+llama3,164,3,1.8,2,1.2,0,2,2,1,0
+ministral-3,164,10,6.1,5,3.0,1,4,4,2,3
+phi4-mini,164,30,18.3,21,12.8,12,9,9,21,1
+mistral,164,87,53.0,31,18.9,27,4,5,67,4
+ALL,1475,759,51.5,260,17.6,239,21,38,597,33

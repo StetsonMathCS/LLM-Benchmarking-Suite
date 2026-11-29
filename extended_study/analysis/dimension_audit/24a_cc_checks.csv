@@ -1,0 +1,60 @@
+scope,task,model,scored_outputs,fail_indentation,fail_naming,fail_quotes,fail_semicolons
+"models, run 1",code_generation,gemma4,164,0,9,59,
+"models, run 1",bug_fixing,gemma4,31,0,0,0,
+"models, run 1",refactoring,gemma4,20,0,0,3,
+"models, run 1",translation,gemma4,30,0,0,0,14
+"models, run 1",test_generation,gemma4,80,0,78,26,
+"models, run 1",code_generation,nemotron-3.5-lightning,163,0,7,19,
+"models, run 1",bug_fixing,nemotron-3.5-lightning,30,0,0,0,
+"models, run 1",refactoring,nemotron-3.5-lightning,20,0,0,1,
+"models, run 1",translation,nemotron-3.5-lightning,30,0,0,0,14
+"models, run 1",test_generation,nemotron-3.5-lightning,80,0,78,4,
+"models, run 1",code_generation,qwen3.8,164,0,8,41,
+"models, run 1",bug_fixing,qwen3.8,31,0,0,0,
+"models, run 1",refactoring,qwen3.8,20,0,0,4,
+"models, run 1",translation,qwen3.8,30,0,0,0,14
+"models, run 1",test_generation,qwen3.8,80,0,53,22,
+"models, run 1",code_generation,gpt-oss,164,0,11,43,
+"models, run 1",bug_fixing,gpt-oss,31,0,0,0,
+"models, run 1",refactoring,gpt-oss,20,0,0,1,
+"models, run 1",translation,gpt-oss,30,0,0,0,14
+"models, run 1",test_generation,gpt-oss,80,0,60,6,
+"models, run 1",code_generation,qwen3.6,164,0,8,39,
+"models, run 1",bug_fixing,qwen3.6,30,0,0,0,
+"models, run 1",refactoring,qwen3.6,20,0,0,2,
+"models, run 1",translation,qwen3.6,30,0,0,0,16
+"models, run 1",test_generation,qwen3.6,77,0,61,9,
+"models, run 1",code_generation,llama3,164,0,7,2,
+"models, run 1",bug_fixing,llama3,31,0,0,2,
+"models, run 1",refactoring,llama3,20,0,0,3,
+"models, run 1",translation,llama3,30,0,0,1,13
+"models, run 1",test_generation,llama3,80,0,78,14,
+"models, run 1",code_generation,ministral-3,164,0,4,5,
+"models, run 1",bug_fixing,ministral-3,31,0,0,2,
+"models, run 1",refactoring,ministral-3,20,0,0,1,
+"models, run 1",translation,ministral-3,30,0,0,0,12
+"models, run 1",test_generation,ministral-3,80,0,79,15,
+"models, run 1",code_generation,phi4-mini,164,0,5,21,
+"models, run 1",bug_fixing,phi4-mini,31,0,0,0,
+"models, run 1",refactoring,phi4-mini,20,0,0,3,
+"models, run 1",translation,phi4-mini,30,0,0,0,13
+"models, run 1",test_generation,phi4-mini,80,0,31,15,
+"models, run 1",code_generation,mistral,164,0,12,31,
+"models, run 1",bug_fixing,mistral,31,0,0,0,
+"models, run 1",refactoring,mistral,20,0,0,0,
+"models, run 1",translation,mistral,30,0,0,1,20
+"models, run 1",test_generation,mistral,80,0,79,13,
+controls,code_generation,control-reference,164,0,9,53,
+controls,bug_fixing,control-reference,31,0,0,0,
+controls,refactoring,control-reference,20,0,0,2,
+controls,test_generation,control-reference,80,0,0,2,
+controls,code_generation,control-echo,164,0,5,46,
+controls,bug_fixing,control-echo,31,0,0,0,
+controls,refactoring,control-echo,20,0,0,1,
+controls,translation,control-echo,30,0,0,0,30
+controls,test_generation,control-echo,80,0,5,26,
+"models, run 1",code_generation,ALL,1475,0,71,260,
+"models, run 1",bug_fixing,ALL,277,0,0,4,
+"models, run 1",refactoring,ALL,180,0,0,18,
+"models, run 1",translation,ALL,270,0,0,2,130
+"models, run 1",test_generation,ALL,717,0,597,124,

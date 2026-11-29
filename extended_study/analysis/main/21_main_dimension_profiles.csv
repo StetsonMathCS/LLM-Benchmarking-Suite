@@ -1,0 +1,10 @@
+model,published_pct,main_dimension_six_tasks_pct,rank,main_dimension_five_tasks_pct,rank_five
+gemma4,87.77,87.33,1,87.76,1
+nemotron-3.5-lightning,87.08,84.80,2,85.67,2
+qwen3.8,85.42,83.01,3,83.03,4
+gpt-oss,84.84,82.32,4,83.04,3
+qwen3.6,84.23,81.49,5,81.14,5
+llama3,77.05,69.12,6,67.84,6
+ministral-3,73.65,64.99,7,63.33,7
+phi4-mini,68.31,56.57,8,52.48,8
+mistral,57.40,41.77,9,35.23,9

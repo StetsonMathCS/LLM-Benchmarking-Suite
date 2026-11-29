@@ -1,0 +1,213 @@
+{
+  "applicable_task_weights": {
+    "bug_fixing": 0.15,
+    "code_generation": 0.27,
+    "code_review": 0.15,
+    "refactoring": 0.15,
+    "test_generation": 0.12,
+    "translation": 0.16
+  },
+  "category_scores": {
+    "analysis": 0.8021,
+    "generation": 0.9022,
+    "transformation": 0.7989
+  },
+  "complete": true,
+  "dimension_scores": {
+    "code_consistency": {
+      "mean_score": 0.8737060041407867,
+      "record_count": 322,
+      "statuses": {
+        "ok": 322
+      }
+    },
+    "functional_correctness": {
+      "mean_score": 0.7341772151898734,
+      "record_count": 79,
+      "statuses": {
+        "candidate_failure": 21,
+        "ok": 58
+      }
+    },
+    "generated_test_effectiveness": {
+      "mean_score": 0.9307882061679529,
+      "record_count": 79,
+      "statuses": {
+        "candidate_failure": 2,
+        "ok": 77
+      }
+    },
+    "linting": {
+      "mean_score": 0.9873417721518988,
+      "record_count": 79,
+      "statuses": {
+        "ok": 79
+      }
+    },
+    "reference_review_similarity": {
+      "mean_score": 0.8021415293216705,
+      "record_count": 20,
+      "statuses": {
+        "ok": 20
+      }
+    },
+    "reference_test_success": {
+      "mean_score": 0.9634146341463414,
+      "record_count": 164,
+      "statuses": {
+        "candidate_failure": 6,
+        "ok": 158
+      }
+    },
+    "runtime_analysis": {
+      "mean_score": 0.6781523886122397,
+      "record_count": 20,
+      "statuses": {
+        "candidate_failure": 6,
+        "ok": 14
+      }
+    },
+    "structural_similarity": {
+      "mean_score": 0.963165462028122,
+      "record_count": 29,
+      "statuses": {
+        "ok": 29
+      }
+    },
+    "vulnerabilities": {
+      "mean_score": 1.0,
+      "record_count": 79,
+      "statuses": {
+        "ok": 79
+      }
+    }
+  },
+  "final_score": 0.8471,
+  "grade": "A-",
+  "overall_pass_rate": 0.9304,
+  "pass_at_k": {
+    "bug_fixing": {
+      "1": 0.8387
+    },
+    "code_generation": {
+      "1": 0.9634
+    },
+    "refactoring": {
+      "1": 0.7
+    },
+    "translation": {
+      "1": 0.6
+    }
+  },
+  "scoring_profile": "revised-v1",
+  "task_scores": {
+    "bug_fixing": {
+      "error_count": 0,
+      "max_score": 1.0,
+      "mean_score": 0.866,
+      "min_score": 0.0,
+      "pass_at_k": {
+        "1": 0.8387
+      },
+      "pass_rate": 0.8387,
+      "record_count": 31,
+      "scored_count": 31,
+      "std_score": 0.3128,
+      "task_name": "bug_fixing"
+    },
+    "code_generation": {
+      "error_count": 0,
+      "max_score": 1.0,
+      "mean_score": 0.9537,
+      "min_score": 0.2667,
+      "pass_at_k": {
+        "1": 0.9634
+      },
+      "pass_rate": 0.9634,
+      "record_count": 164,
+      "scored_count": 164,
+      "std_score": 0.1303,
+      "task_name": "code_generation"
+    },
+    "code_review": {
+      "error_count": 0,
+      "max_score": 0.8786,
+      "mean_score": 0.8021,
+      "min_score": 0.6909,
+      "pass_rate": 1.0,
+      "record_count": 20,
+      "scored_count": 20,
+      "std_score": 0.0404,
+      "task_name": "code_review"
+    },
+    "refactoring": {
+      "error_count": 0,
+      "max_score": 1.0,
+      "mean_score": 0.7607,
+      "min_score": 0.15,
+      "pass_at_k": {
+        "1": 0.7
+      },
+      "pass_rate": 0.7,
+      "record_count": 20,
+      "scored_count": 20,
+      "std_score": 0.3555,
+      "task_name": "refactoring"
+    },
+    "test_generation": {
+      "error_count": 0,
+      "max_score": 1.0,
+      "mean_score": 0.8508,
+      "min_score": 0.0,
+      "pass_rate": 0.9625,
+      "record_count": 80,
+      "scored_count": 80,
+      "std_score": 0.166,
+      "task_name": "test_generation"
+    },
+    "translation": {
+      "error_count": 0,
+      "max_score": 1.0,
+      "mean_score": 0.77,
+      "min_score": 0.425,
+      "pass_at_k": {
+        "1": 0.6
+      },
+      "pass_rate": 0.8667,
+      "record_count": 30,
+      "scored_count": 30,
+      "std_score": 0.2478,
+      "task_name": "translation"
+    }
+  },
+  "token_usage": {
+    "counted_input_tokens": 161300,
+    "counted_output_tokens": 1036822,
+    "counted_total_tokens": 1198122,
+    "detail": "usage/summary.json",
+    "embedding": {
+      "counted_input_tokens": 4533,
+      "counted_output_tokens": 0,
+      "counted_total_tokens": 4533,
+      "requests_total": 20,
+      "requests_with_unknown_usage": 0
+    },
+    "generation": {
+      "counted_input_tokens": 156767,
+      "counted_output_tokens": 1036822,
+      "counted_total_tokens": 1193589,
+      "requests_total": 345,
+      "requests_with_unknown_usage": 0
+    },
+    "inherited_requests": 0,
+    "known_coverage": 1.0,
+    "requests_total": 365,
+    "requests_with_known_usage": 365,
+    "requests_with_unknown_usage": 0,
+    "totals_are_exact": true
+  },
+  "total_errors": 0,
+  "total_passed": 321,
+  "total_records": 345,
+  "total_scored": 345
+}

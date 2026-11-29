@@ -1,0 +1,10 @@
+model,ollama_tag,evaluator,profile_hash,git_sha,git_dirty,temperature,max_tokens,samples,started,completed
+gemma4,gemma4:31b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-11,2026-11-12
+nemotron-3.5-lightning,nemotron-3.5-lightning:30b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-11,2026-11-11
+qwen3.8,qwen3.8:27b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-11,2026-11-11
+gpt-oss,gpt-oss:20b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-12,2026-11-12
+qwen3.6,qwen3.6:35b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-11,2026-11-11
+llama3,llama3:70b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-12,2026-11-12
+ministral-3,ministral-3:3b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-12,2026-11-12
+phi4-mini,phi4-mini:3.8b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-12,2026-11-12
+mistral,mistral:7b,revised-v1,88e485d3,1e0c2a06,True,provider default,16384,1,2026-11-12,2026-11-12

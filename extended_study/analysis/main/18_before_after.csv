@@ -1,0 +1,10 @@
+model,before_final_pct,before_hit_limit,before_empty,after_final_pct,after_hit_limit,after_empty,after_not_scored,change_points
+gemma4,83.54,11,7,87.77,0,0,0,+4.23
+nemotron-3.5-lightning,68.17,80,71,87.08,2,2,0,+18.91
+qwen3.8,85.68,3,2,85.42,0,0,0,-0.26
+gpt-oss,84.53,2,1,84.84,0,0,0,+0.31
+qwen3.6,57.41,153,139,84.23-85.16,0,0,4,+26.81
+llama3,77.70,0,0,77.05,0,0,0,-0.65
+ministral-3,73.52,0,0,73.65-73.78,0,0,1,+0.13
+phi4-mini,68.70,3,0,68.31,5,0,0,-0.39
+mistral,56.09,1,0,57.40,0,0,0,+1.31

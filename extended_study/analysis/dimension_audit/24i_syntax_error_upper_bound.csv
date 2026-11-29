@@ -1,0 +1,10 @@
+model,syntax_error_failures,final_score,final_score_if_those_records_passed,gain_points,rank_if_those_records_passed
+gemma4,1,87.77,87.89,0.11,1
+nemotron-3.5-lightning,1,87.08,87.65,0.56,2
+qwen3.8,1,85.42,85.54,0.11,4
+gpt-oss,10,84.84,85.89,1.06,3
+qwen3.6,1,84.23,84.34,0.11,5
+llama3,0,77.05,77.05,0.00,6
+ministral-3,2,73.65,74.33,0.67,7
+phi4-mini,29,68.31,71.56,3.25,8
+mistral,22,57.40,64.06,6.65,9

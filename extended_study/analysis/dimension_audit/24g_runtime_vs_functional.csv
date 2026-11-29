@@ -1,0 +1,10 @@
+model,functional_correctness_mean,runtime_analysis_mean
+gemma4,0.850,0.814
+nemotron-3.5-lightning,0.800,0.776
+qwen3.8,0.750,0.720
+gpt-oss,0.800,0.777
+qwen3.6,0.650,0.630
+llama3,0.700,0.676
+ministral-3,0.600,0.598
+phi4-mini,0.600,0.580
+mistral,0.250,0.249

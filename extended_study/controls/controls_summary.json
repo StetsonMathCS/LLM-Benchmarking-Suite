@@ -1,0 +1,114 @@
+[
+  {
+    "control": "echo",
+    "task": "bug_fixing",
+    "records": 31,
+    "mean_score": 0.3903,
+    "pass_rate": 0.129,
+    "errors": 0
+  },
+  {
+    "control": "echo",
+    "task": "code_generation",
+    "records": 164,
+    "mean_score": 0.3585,
+    "pass_rate": 0.0,
+    "errors": 0
+  },
+  {
+    "control": "echo",
+    "task": "code_review",
+    "records": 20,
+    "mean_score": 0.7274,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "echo",
+    "task": "refactoring",
+    "records": 20,
+    "mean_score": 0.6923,
+    "pass_rate": 0.6,
+    "errors": 0
+  },
+  {
+    "control": "echo",
+    "task": "test_generation",
+    "records": 80,
+    "mean_score": 0.2177,
+    "pass_rate": 0.0,
+    "errors": 0
+  },
+  {
+    "control": "echo",
+    "task": "translation",
+    "records": 30,
+    "mean_score": 0.425,
+    "pass_rate": 0.0,
+    "errors": 0
+  },
+  {
+    "control": "fixed_output",
+    "task": "bug_fixing",
+    "records": 31,
+    "mean_score": 0.9521,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "fixed_output",
+    "task": "translation",
+    "records": 30,
+    "mean_score": 0.995,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "generic_review",
+    "task": "code_review",
+    "records": 20,
+    "mean_score": 0.6064,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "reference",
+    "task": "bug_fixing",
+    "records": 31,
+    "mean_score": 0.9993,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "reference",
+    "task": "code_generation",
+    "records": 164,
+    "mean_score": 0.9496,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "reference",
+    "task": "code_review",
+    "records": 20,
+    "mean_score": 1.0,
+    "pass_rate": 0.9,
+    "errors": 2
+  },
+  {
+    "control": "reference",
+    "task": "refactoring",
+    "records": 20,
+    "mean_score": 0.9939,
+    "pass_rate": 1.0,
+    "errors": 0
+  },
+  {
+    "control": "reference",
+    "task": "test_generation",
+    "records": 80,
+    "mean_score": 0.9979,
+    "pass_rate": 1.0,
+    "errors": 0
+  }
+]

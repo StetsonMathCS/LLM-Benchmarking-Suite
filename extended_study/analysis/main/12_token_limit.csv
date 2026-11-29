@@ -1,0 +1,10 @@
+model,records,hit_token_limit,share_hit_token_limit,empty_outputs,share_empty,median_completion_tokens,p90_completion_tokens,max_completion_tokens
+gemma4,345,0,0.0000,0,0.0000,1005,2731,7429
+nemotron-3.5-lightning,345,2,0.0058,2,0.0058,2380,5036,16384
+qwen3.8,345,0,0.0000,0,0.0000,847,2091,5418
+gpt-oss,345,0,0.0000,0,0.0000,558,1773,7356
+qwen3.6,345,0,0.0000,0,0.0000,3848,7805,14513
+llama3,345,0,0.0000,0,0.0000,98,355,1263
+ministral-3,345,0,0.0000,0,0.0000,116,661,1548
+phi4-mini,345,5,0.0145,0,0.0000,133,442,16384
+mistral,345,0,0.0000,0,0.0000,303,525,11041

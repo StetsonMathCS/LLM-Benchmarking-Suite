@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Rank stability under 10,000 random weight vectors. Centred: Dirichlet draws around the published task and dimension weights (concentration 50). Uniform: weights drawn uniformly from the simplex.}
+\label{tab:weightsens}
+\begin{tabular}{lrcrcr}
+\toprule
+ & & \multicolumn{2}{c}{Centred} & \multicolumn{2}{c}{Uniform} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6}
+Model & Publ. & 5--95\% & $P$(1st) & 5--95\% & $P$(1st) \\
+\midrule
+gemma4 & 1 & 1--2 & 0.94 & 1--5 & 0.51 \\
+nemotron-3.5-lightning & 2 & 1--2 & 0.06 & 1--4 & 0.33 \\
+qwen3.8 & 3 & 3--4 & 0.00 & 1--4 & 0.10 \\
+gpt-oss & 4 & 3--5 & 0.00 & 1--5 & 0.06 \\
+qwen3.6 & 5 & 4--5 & 0.00 & 3--5 & 0.00 \\
+llama3 & 6 & 6--6 & 0.00 & 5--7 & 0.00 \\
+ministral-3 & 7 & 7--7 & 0.00 & 6--8 & 0.00 \\
+phi4-mini & 8 & 8--8 & 0.00 & 6--8 & 0.01 \\
+mistral & 9 & 9--9 & 0.00 & 9--9 & 0.00 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\footnotesize Publ.: published rank. 5--95\%: 5th to 95th percentile of the rank across draws.}
+\end{table}

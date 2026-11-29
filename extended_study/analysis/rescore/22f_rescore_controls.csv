@@ -1,0 +1,3 @@
+control,translation_records,records_with_parse_error,original_translation_pct,js_checks_translation_pct,value_match_translation_pct,both_translation_pct
+control-echo,30,22,42.50,32.50,42.50,32.50
+control-fixed_output,30,0,99.50,99.50,99.50,99.50

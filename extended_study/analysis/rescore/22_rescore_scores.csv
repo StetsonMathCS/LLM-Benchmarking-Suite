@@ -1,0 +1,10 @@
+model,original_translation_pct,original_final_pct,original_rank,js_checks_translation_pct,js_checks_final_pct,js_checks_rank,value_match_translation_pct,value_match_final_pct,value_match_rank,both_translation_pct,both_final_pct,both_rank
+gemma4,78.17,87.77,1,76.83,87.56,1,96.50,90.71,1,95.17,90.49,1
+nemotron-3.5-lightning,76.50,87.08,2,75.17,86.87,2,94.83,90.02,2,93.50,89.80,2
+qwen3.8,78.17,85.42,3,76.83,85.21,3,96.50,88.36,3,95.17,88.14,3
+gpt-oss,78.17,84.84,4,76.83,84.62,4,96.50,87.77,4,95.17,87.56,4
+qwen3.6,76.00,84.23,5,74.67,84.01,5,94.33,87.16,5,93.00,86.95,5
+llama3,71.50,77.05,6,69.83,76.78,6,86.50,79.45,6,84.83,79.18,6
+ministral-3,78.67,73.65,7,77.67,73.49,7,95.33,76.32,7,94.33,76.16,7
+phi4-mini,76.75,68.31,8,75.42,68.10,8,88.42,70.18,8,87.08,69.96,8
+mistral,63.08,57.40,9,58.42,56.65,9,73.08,59.00,9,68.42,58.25,9

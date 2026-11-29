@@ -1,0 +1,10 @@
+model,records_with_binary_check,records_whose_outcome_differs_between_runs,percent,code_generation,bug_fixing,refactoring,translation
+gemma4,245,3,1.2,0,1,2,0
+nemotron-3.5-lightning,245,22,9.0,16,4,2,0
+qwen3.8,245,8,3.3,4,3,1,0
+gpt-oss,245,34,13.9,26,7,1,0
+qwen3.6,245,19,7.8,11,4,3,1
+llama3,245,41,16.7,31,5,5,0
+ministral-3,245,26,10.6,18,5,3,0
+phi4-mini,245,64,26.1,49,12,2,1
+mistral,245,62,25.3,41,11,4,6

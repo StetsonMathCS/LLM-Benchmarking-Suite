@@ -1,0 +1,10 @@
+model,scored_suites,mean_validity,mean_mutation_detection,suites_with_detection_1,suites_with_validity_1
+gemma4,79,0.980,0.975,72,62
+nemotron-3.5-lightning,80,0.981,0.976,73,67
+qwen3.8,73,0.912,0.945,66,20
+gpt-oss,73,0.919,0.980,68,31
+qwen3.6,76,0.960,0.978,70,51
+llama3,78,0.794,0.978,72,9
+ministral-3,73,0.722,0.979,68,3
+phi4-mini,57,0.691,0.959,51,6
+mistral,72,0.564,0.940,63,2

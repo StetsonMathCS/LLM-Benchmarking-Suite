@@ -1,0 +1,8 @@
+task,echo,fixed_output,generic_review,reference,model_min,model_mean,model_max,models_scoring_below_unchanged_input
+code_generation,35.85,,,94.96,58.82,84.75,95.81,0
+bug_fixing,39.03,95.21,,99.93,48.99,79.10,93.01,0
+refactoring,69.23,,,99.39,39.71,72.79,86.50,3
+translation,42.50,99.50,,,63.08,75.22,78.67,0
+test_generation,21.77,,,99.79,52.50,73.67,88.29,0
+code_review,72.74,,60.64,100.00,74.37,79.85,84.91,0
+FINAL,46.24,,,,57.40,78.52,87.77,0

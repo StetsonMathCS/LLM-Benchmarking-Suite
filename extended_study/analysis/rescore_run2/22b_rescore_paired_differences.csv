@@ -1,0 +1,9 @@
+higher_model_original_order,lower_model,original_diff,original_ci95_low,original_ci95_high,original_excludes_zero,js_checks_diff,js_checks_ci95_low,js_checks_ci95_high,js_checks_excludes_zero,value_match_diff,value_match_ci95_low,value_match_ci95_high,value_match_excludes_zero,both_diff,both_ci95_low,both_ci95_high,both_excludes_zero
+gemma4,nemotron-3.5-lightning,0.63,-0.93,2.20,no,0.63,-0.93,2.20,no,0.63,-0.93,2.20,no,0.63,-0.93,2.20,no
+nemotron-3.5-lightning,qwen3.8,1.30,-0.43,3.10,no,1.30,-0.43,3.10,no,1.30,-0.43,3.10,no,1.30,-0.43,3.10,no
+qwen3.8,qwen3.6,0.45,-1.58,2.75,no,0.45,-1.58,2.75,no,0.45,-1.58,2.75,no,0.45,-1.58,2.75,no
+qwen3.6,gpt-oss,1.58,-1.46,4.55,no,1.58,-1.46,4.55,no,1.58,-1.46,4.55,no,1.58,-1.46,4.55,no
+gpt-oss,llama3,6.34,3.70,9.04,yes,6.45,3.77,9.18,yes,6.87,4.19,9.61,yes,6.98,4.25,9.75,yes
+llama3,ministral-3,2.42,-1.01,5.90,no,2.26,-1.22,5.75,no,2.16,-1.36,5.75,no,2.00,-1.58,5.61,no
+ministral-3,phi4-mini,7.74,4.72,10.86,yes,7.80,4.79,10.90,yes,8.28,5.14,11.56,yes,8.33,5.17,11.61,yes
+phi4-mini,mistral,8.04,3.86,12.15,yes,8.52,4.30,12.71,yes,8.84,4.68,13.04,yes,9.32,5.03,13.62,yes

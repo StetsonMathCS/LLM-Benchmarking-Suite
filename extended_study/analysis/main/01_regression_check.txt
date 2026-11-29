@@ -1,0 +1,22 @@
+Regression check: scores recomputed from stored per-record dimension results
+
+max |recomputed - stored| record composite, code_generation: 0.00e+00
+max |recomputed - stored| record composite, bug_fixing:      5.55e-17
+max |recomputed - stored| record composite, refactoring:     0.00e+00
+max |recomputed - stored| record composite, translation:     0.00e+00
+max |recomputed - stored| record composite, test_generation: 0.00e+00
+max |recomputed - stored| record composite, code_review:     0.00e+00
+
+model                      recomputed    summary      paper      match
+gemma4                         0.8777     0.8777          -        yes
+nemotron-3.5-lightning         0.8708     0.8708          -        yes
+qwen3.8                        0.8542     0.8542          -        yes
+gpt-oss                        0.8484     0.8484          -        yes
+qwen3.6                        0.8423          -          - no official score (4 not scored)
+llama3                         0.7705     0.7705          -        yes
+ministral-3                    0.7365          -          - no official score (1 not scored)
+phi4-mini                      0.6831     0.6831          -        yes
+mistral                        0.5740     0.5740          -        yes
+
+max |recomputed - summary| task mean: 4.93e-05 (summary values are rounded to 4 decimals)
+RESULT: all final scores reproduced
